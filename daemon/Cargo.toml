@@ -1,0 +1,14 @@
+[package]
+name = "pixelperch-daemon"
+description = "User service: PixelPerch's core logic on the session bus (org.pixelperch.Core)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "pixelperch-daemon"
+path = "src/main.rs"
+
+[dependencies]
+pixelperch-core = { path = "../core" }
+zbus = "5"

@@ -1,0 +1,14 @@
+[package]
+name = "pixelperch-core"
+description = "Portable logic of PixelPerch (reminders, calendar feeds, notes, i18n) for Linux"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock", "std", "unstable-locales"] }
+chrono-tz = "0.10"
+png = "0.17"
+rrule = "0.14"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

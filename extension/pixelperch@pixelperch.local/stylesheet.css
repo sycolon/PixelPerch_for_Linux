@@ -1,0 +1,1523 @@
+/* PixelPerch island. Sizes here are CSS pixels; the shell scales them. */
+
+.pixelperch-island {
+    background-color: #000;
+    color: #fff;
+    border-radius: 0 0 14px 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.pixelperch-island.open {
+    border-radius: 0 0 26px 26px;
+}
+
+.pixelperch-time {
+    font-weight: bold;
+    font-size: 13px;
+    padding: 5px 12px 0 12px;
+    text-align: center;
+}
+
+.pixelperch-island.open .pixelperch-time {
+    font-size: 16px;
+    padding-top: 10px;
+}
+
+.pixelperch-body {
+    padding: 2px 20px 14px 20px;
+    spacing: 6px;
+}
+
+.pixelperch-date {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.65);
+    text-align: center;
+}
+
+.pixelperch-reminder {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.92);
+    text-align: center;
+}
+
+.pixelperch-reminder.announce {
+    font-weight: bold;
+}
+
+.pixelperch-entry {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    caret-color: #fff;
+    border-radius: 12px;
+    padding: 6px 12px;
+    font-size: 13px;
+    min-height: 20px;
+}
+
+.pixelperch-entry:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.pixelperch-preview {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    min-height: 16px;
+}
+
+.pixelperch-page {
+    spacing: 6px;
+}
+
+.pixelperch-tabs {
+    spacing: 6px;
+    padding-bottom: 6px;
+}
+
+.pixelperch-tab {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 12px;
+    padding: 3px 12px;
+    border-radius: 12px;
+}
+
+.pixelperch-tab:hover {
+    color: #fff;
+}
+
+.pixelperch-tab.active {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.pixelperch-music-top {
+    spacing: 12px;
+}
+
+.pixelperch-cover {
+    width: 64px;
+    height: 64px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.pixelperch-music-info {
+    spacing: 2px;
+}
+
+.pixelperch-music-title {
+    font-weight: bold;
+    font-size: 14px;
+    color: #fff;
+}
+
+.pixelperch-music-artist {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.pixelperch-controls {
+    spacing: 6px;
+    padding-top: 2px;
+}
+
+.pixelperch-button {
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 14px;
+}
+
+.pixelperch-button:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.pixelperch-seek-area {
+    padding: 6px 0;
+}
+
+.pixelperch-seek-track {
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.pixelperch-seek-fill {
+    background-color: #fff;
+    border-radius: 2px;
+}
+
+.pixelperch-time-small {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.pixelperch-notes-bar {
+    spacing: 4px;
+}
+
+.pixelperch-note-scroll {
+    height: 84px;
+}
+
+.pixelperch-note-entry {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    caret-color: #fff;
+    border-radius: 10px;
+    padding: 6px 10px;
+    font-size: 13px;
+    min-height: 68px;
+}
+
+.pixelperch-note-entry:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.pixelperch-delete {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 12px;
+}
+
+.pixelperch-delete:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.pixelperch-delete.armed {
+    color: #fff;
+    background-color: rgba(220, 60, 60, 0.85);
+}
+
+.pixelperch-results {
+    spacing: 2px;
+}
+
+.pixelperch-result {
+    padding: 3px 8px;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.pixelperch-result StBoxLayout {
+    spacing: 8px;
+}
+
+.pixelperch-result:selected,
+.pixelperch-result:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.pixelperch-result-title {
+    font-size: 13px;
+}
+
+.pixelperch-result-kind {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.55);
+    max-width: 130px;
+}
+
+.pixelperch-search-hint {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.6);
+    padding: 8px 0;
+    text-align: center;
+}
+
+/* ---- glass and the calendar ------------------------------------------------ */
+
+.pixelperch-island.open {
+    background-color: rgba(34, 28, 52, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-top-width: 0;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+}
+
+.pixelperch-island.open.flat {
+    background-color: rgba(22, 18, 34, 0.88);
+}
+
+.pixelperch-tabs {
+    spacing: 10px;
+}
+
+.pixelperch-tab {
+    color: rgba(255, 255, 255, 0.55);
+    padding: 4px 9px 5px 9px;
+    border-bottom: 2px solid transparent;
+    border-radius: 6px;
+}
+
+.pixelperch-tab:hover {
+    color: #fff;
+}
+
+.pixelperch-tab.active {
+    color: #fff;
+    border-bottom: 2px solid #22d3ee;
+}
+
+.pixelperch-home {
+    spacing: 0;
+}
+
+.pixelperch-left {
+    width: 200px;
+    spacing: 4px;
+}
+
+.pixelperch-right {
+    margin-left: 26px;
+    spacing: 2px;
+}
+
+.pixelperch-dayhead {
+    spacing: 10px;
+}
+
+.pixelperch-daynum {
+    font-size: 46px;
+    font-weight: bold;
+}
+
+.pixelperch-dayname {
+    font-size: 17px;
+    font-weight: bold;
+    color: #22d3ee;
+}
+
+.pixelperch-daysub {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.pixelperch-dayclock {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.pixelperch-remlist {
+    spacing: 2px;
+    padding-top: 6px;
+}
+
+.pixelperch-remrow {
+    spacing: 8px;
+}
+
+.pixelperch-bell {
+    color: #22d3ee;
+}
+
+.pixelperch-remtime {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pixelperch-remwhat {
+    font-size: 12px;
+}
+
+.pixelperch-remove {
+    color: rgba(255, 255, 255, 0.5);
+    padding: 2px 4px;
+    border-radius: 8px;
+}
+
+.pixelperch-remove:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.pixelperch-none {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.pixelperch-monthbar {
+    spacing: 4px;
+}
+
+.pixelperch-month {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.pixelperch-weekdays {
+    spacing: 0;
+}
+
+.pixelperch-weekday {
+    width: 36px;
+    font-size: 11px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.6);
+    text-align: center;
+}
+
+.pixelperch-gridrow {
+    spacing: 0;
+}
+
+.pixelperch-day {
+    width: 36px;
+    height: 30px;
+    border-radius: 15px;
+    font-size: 13px;
+    color: #fff;
+}
+
+.pixelperch-day:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.pixelperch-day.other {
+    color: rgba(255, 255, 255, 0.32);
+}
+
+.pixelperch-day.selected {
+    border: 1px solid rgba(255, 255, 255, 0.65);
+}
+
+.pixelperch-day.today {
+    background-color: #22d3ee;
+    color: #06222b;
+    font-weight: bold;
+}
+
+.pixelperch-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: #22d3ee;
+    margin-bottom: 3px;
+}
+
+.pixelperch-day.today .pixelperch-dot {
+    background-color: #06222b;
+}
+
+/* ---- clipboard ------------------------------------------------------------------ */
+
+.pixelperch-clipbar {
+    spacing: 6px;
+}
+
+.pixelperch-chip {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 14px;
+}
+
+.pixelperch-chip:hover {
+    color: #fff;
+}
+
+.pixelperch-chip.active {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.pixelperch-clipsearch {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    caret-color: #fff;
+    border-radius: 14px;
+    padding: 3px 10px;
+    font-size: 12px;
+}
+
+.pixelperch-clipsearch:focus {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.pixelperch-button.armed {
+    color: #fff;
+    background-color: rgba(220, 60, 60, 0.85);
+    border-radius: 12px;
+}
+
+.pixelperch-clipscroll {
+    height: 164px;
+}
+
+.pixelperch-cliprow {
+    spacing: 10px;
+    padding-bottom: 6px;
+}
+
+.pixelperch-clipcard {
+    width: 150px;
+    height: 150px;
+    padding: 9px 10px 6px 10px;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.pixelperch-clipcard:hover {
+    background-color: rgba(255, 255, 255, 0.17);
+}
+
+.pixelperch-clipbody {
+    spacing: 4px;
+}
+
+.pixelperch-cliptext {
+    font-size: 13px;
+}
+
+.pixelperch-cliphost {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.pixelperch-cliplink {
+    font-size: 11px;
+    color: #22d3ee;
+}
+
+.pixelperch-clipicon {
+    color: #22d3ee;
+}
+
+.pixelperch-clipfoot {
+    spacing: 6px;
+    height: 24px;
+}
+
+.pixelperch-clipkind,
+.pixelperch-clipage {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pixelperch-clipbutton {
+    color: rgba(255, 255, 255, 0.55);
+    padding: 3px;
+    border-radius: 8px;
+}
+
+.pixelperch-clipbutton:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.pixelperch-clipbutton.pinned {
+    color: #22d3ee;
+}
+
+/* ---- the music page, in the screenshot's layout -------------------------------- */
+
+.pixelperch-musicpage {
+    spacing: 4px;
+}
+
+.pixelperch-music-top {
+    spacing: 16px;
+}
+
+.pixelperch-cover {
+    width: 112px;
+    height: 112px;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.pixelperch-badge {
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+    border: 3px solid rgba(20, 16, 24, 0.9);
+    background-color: #22d3ee;
+    color: #2a1810;
+}
+
+.pixelperch-music-title {
+    font-weight: bold;
+    font-size: 20px;
+    color: #fff;
+}
+
+.pixelperch-music-artist {
+    font-size: 15px;
+    color: #22d3ee;
+}
+
+.pixelperch-musicright {
+    width: 190px;
+    spacing: 10px;
+}
+
+.pixelperch-controls {
+    spacing: 14px;
+}
+
+.pixelperch-volumerow {
+    spacing: 10px;
+}
+
+.pixelperch-volumeicon {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.pixelperch-volume {
+    height: 18px;
+}
+
+.pixelperch-seek-area {
+    height: 24px;
+}
+
+.pixelperch-time-small {
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.pixelperch-lyrics {
+    spacing: 2px;
+    padding-top: 6px;
+}
+
+.pixelperch-lyric-now {
+    font-weight: bold;
+    font-size: 16px;
+    color: #fff;
+    text-align: center;
+}
+
+.pixelperch-lyric-next {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.55);
+    text-align: center;
+}
+
+/* ---- the search page, in the screenshot's layout -------------------------------- */
+
+.pixelperch-searchpage {
+    spacing: 6px;
+}
+
+.pixelperch-searchbar {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    caret-color: #fff;
+    border-radius: 22px;
+    padding: 9px 16px;
+    font-size: 16px;
+    min-height: 24px;
+}
+
+.pixelperch-searchbar:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.pixelperch-sectionbar {
+    padding: 2px 10px 0 10px;
+}
+
+.pixelperch-sectiontitle {
+    font-size: 13px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.pixelperch-sectionlink {
+    font-size: 13px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.6);
+    padding: 0 8px;
+    border-radius: 10px;
+}
+
+.pixelperch-sectionlink:hover {
+    color: #fff;
+}
+
+.pixelperch-results {
+    spacing: 20px;
+}
+
+.pixelperch-column {
+    spacing: 2px;
+}
+
+.pixelperch-result {
+    padding: 5px 10px;
+    border-radius: 12px;
+}
+
+.pixelperch-result-title {
+    font-size: 15px;
+}
+
+/* ---- the notes page, in the screenshot's layout --------------------------------- */
+
+.pixelperch-notespage {
+    spacing: 14px;
+}
+
+.pixelperch-noteleft {
+    width: 180px;
+    spacing: 8px;
+}
+
+.pixelperch-newnote {
+    background-color: rgba(255, 255, 255, 0.14);
+    border-radius: 18px;
+    padding: 8px 14px;
+    color: #fff;
+}
+
+.pixelperch-newnote:hover {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.pixelperch-newnote-label {
+    font-size: 15px;
+    font-weight: bold;
+    padding-left: 10px;
+}
+
+.pixelperch-notelist {
+    height: 170px;
+}
+
+.pixelperch-notelist-box {
+    spacing: 2px;
+}
+
+.pixelperch-noterow {
+    padding: 7px 12px;
+    border-radius: 12px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 15px;
+}
+
+.pixelperch-noterow:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.pixelperch-noterow.active {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #fff;
+    font-weight: bold;
+}
+
+.pixelperch-noterow.blank {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.pixelperch-notepanel {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    padding: 12px 16px 8px 16px;
+}
+
+.pixelperch-note-scroll {
+    height: 150px;
+}
+
+.pixelperch-note-entry {
+    background-color: transparent;
+    padding: 0;
+    border-radius: 0;
+    font-size: 15px;
+    min-height: 100px;
+}
+
+.pixelperch-note-entry:focus {
+    background-color: transparent;
+}
+
+.pixelperch-notefoot {
+    spacing: 6px;
+    height: 28px;
+}
+
+.pixelperch-notestatus {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.pixelperch-notetrash {
+    color: rgba(255, 255, 255, 0.55);
+    padding: 4px 6px;
+    border-radius: 10px;
+}
+
+.pixelperch-notetrash:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.pixelperch-notetrash.armed {
+    color: #fff;
+    background-color: rgba(220, 60, 60, 0.85);
+}
+
+/* ---- the system tab ---------------------------------------------------------------- */
+
+.pixelperch-syspage {
+    spacing: 6px;
+}
+
+.pixelperch-syscards {
+    spacing: 5px;
+}
+
+.pixelperch-syscard {
+    width: 96px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 7px 6px 4px 8px;
+}
+
+.pixelperch-syslabel {
+    font-size: 11px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.pixelperch-sysvalue {
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.pixelperch-spark {
+    height: 38px;
+}
+
+.pixelperch-sysheader {
+    spacing: 4px;
+    padding: 2px 8px 0 4px;
+}
+
+.pixelperch-syschip {
+    font-size: 13px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.6);
+    padding: 3px 14px;
+    border-radius: 14px;
+}
+
+.pixelperch-syschip:hover {
+    color: #fff;
+}
+
+.pixelperch-syschip.active {
+    color: #22d3ee;
+    background-color: rgba(34, 211, 238, 0.22);
+}
+
+.pixelperch-sysrows {
+    spacing: 1px;
+}
+
+.pixelperch-sysrow {
+    spacing: 10px;
+    padding: 2px 4px;
+    height: 28px;
+}
+
+.pixelperch-sysname {
+    font-size: 15px;
+}
+
+.pixelperch-syscpu {
+    font-size: 14px;
+    width: 64px;
+    text-align: right;
+}
+
+.pixelperch-sysmem {
+    font-size: 14px;
+    width: 72px;
+    text-align: right;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.pixelperch-sysclose {
+    color: rgba(255, 255, 255, 0.6);
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 4px 12px;
+}
+
+.pixelperch-sysclose:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.pixelperch-sysclose.armed {
+    color: #fff;
+    background-color: rgba(220, 60, 60, 0.9);
+}
+
+/* ---- widgets page: weather, drives, timer ---- */
+
+.pixelperch-widgetspage {
+    spacing: 9px;
+    padding-top: 2px;
+}
+
+.pixelperch-wcard {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    padding: 11px 14px 10px 14px;
+}
+
+/* St sizes the content: the padding (14px a side) comes on top of these widths.
+   580px inside the island = 262 + 170 + 130 + two gaps of 9px. */
+.pixelperch-weather {
+    min-width: 234px;
+}
+
+.pixelperch-drives {
+    width: 142px;
+}
+
+.pixelperch-timer {
+    width: 102px;
+}
+
+.pixelperch-wcity {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.pixelperch-wentry {
+    font-size: 13px;
+    min-height: 18px;
+    padding: 2px 8px;
+    border-radius: 9px;
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    caret-color: #fff;
+}
+
+.pixelperch-wtemp {
+    font-size: 40px;
+    font-weight: 300;
+}
+
+.pixelperch-wicon {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.pixelperch-wi-sun {
+    color: #fbbf24;
+}
+
+.pixelperch-wi-moon {
+    color: #c7d2fe;
+}
+
+.pixelperch-wi-cloud {
+    color: #e2e8f0;
+}
+
+.pixelperch-wi-rain {
+    color: #60a5fa;
+}
+
+.pixelperch-wi-snow {
+    color: #f1f5f9;
+}
+
+.pixelperch-wi-storm {
+    color: #c4b5fd;
+}
+
+.pixelperch-wdesc {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.pixelperch-wrange {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.pixelperch-wdays {
+    margin-top: 6px;
+}
+
+.pixelperch-wdayname {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.pixelperch-wdayrange {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.pixelperch-wtitle {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.pixelperch-driverows {
+    spacing: 9px;
+}
+
+.pixelperch-driverow {
+    spacing: 4px;
+}
+
+.pixelperch-drivename {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pixelperch-drivefree {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.pixelperch-dbar {
+    height: 6px;
+}
+
+.pixelperch-tgrid {
+    spacing: 6px;
+}
+
+.pixelperch-trow {
+    spacing: 6px;
+}
+
+.pixelperch-tbtn {
+    background-color: rgba(255, 255, 255, 0.13);
+    border-radius: 14px;
+    padding: 9px 0;
+    min-width: 42px;
+}
+
+.pixelperch-tbtn:hover {
+    background-color: rgba(255, 255, 255, 0.24);
+}
+
+.pixelperch-tnum {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.pixelperch-tunit {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.pixelperch-tclock {
+    font-size: 26px;
+    font-weight: bold;
+    color: #22d3ee;
+}
+
+.pixelperch-trun {
+    spacing: 4px;
+}
+
+.pixelperch-tstop {
+    margin-top: 8px;
+    padding: 5px 16px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.14);
+    font-size: 12px;
+}
+
+.pixelperch-tstop:hover {
+    background-color: rgba(248, 113, 113, 0.45);
+}
+
+/* ---- wallpapers page ---- */
+
+.pixelperch-wallpage {
+    spacing: 8px;
+    padding-top: 2px;
+}
+
+.pixelperch-wpbar {
+    spacing: 2px;
+}
+
+.pixelperch-wpchip {
+    padding: 4px 9px;
+    border-radius: 14px;
+    font-size: 12px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.pixelperch-wpchip:hover {
+    color: #fff;
+}
+
+.pixelperch-wpchip.active {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #fff;
+}
+
+/* the section the daily wallpaper comes from */
+.pixelperch-wpchip.daily {
+    border-bottom: 2px solid #22d3ee;
+}
+
+.pixelperch-wpdaily {
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.pixelperch-wpswitch {
+    width: 32px;
+    height: 16px;
+    border-radius: 10px;
+    padding: 2px;
+    background-color: rgba(255, 255, 255, 0.24);
+}
+
+.pixelperch-wpswitch.on {
+    background-color: #22d3ee;
+}
+
+.pixelperch-wpknob {
+    width: 16px;
+    height: 16px;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.pixelperch-wpcolumns {
+    spacing: 8px;
+}
+
+.pixelperch-wpcolumn {
+    spacing: 8px;
+}
+
+/* 178 x 100 and a 3px border: 184 x 106 in all */
+.pixelperch-wptile {
+    width: 178px;
+    height: 100px;
+    border: 3px solid transparent;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.1);
+    background-size: cover;
+}
+
+.pixelperch-wptile:hover {
+    border-color: rgba(255, 255, 255, 0.45);
+}
+
+.pixelperch-wptile.selected {
+    border-color: #22d3ee;
+}
+
+.pixelperch-wpcheck {
+    background-color: rgba(20, 16, 32, 0.72);
+    border-radius: 99px;
+    padding: 5px;
+    margin: 5px;
+    color: #fff;
+}
+
+.pixelperch-wplabel {
+    background-color: rgba(20, 16, 32, 0.68);
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 9px;
+    border-radius: 10px;
+    margin: 0 0 5px 5px;
+}
+
+.pixelperch-wpmessage {
+    padding: 40px 10px;
+}
+
+/* ---- controls page: volume, brightness, battery, tiles ---- */
+
+.pixelperch-ctlpage {
+    spacing: 10px;
+    padding-top: 2px;
+}
+
+.pixelperch-ctlleft {
+    width: 290px;
+    spacing: 8px;
+}
+
+.pixelperch-ctlcard {
+    spacing: 6px;
+}
+
+.pixelperch-ctlhead {
+    spacing: 8px;
+}
+
+.pixelperch-ctlcircle {
+    width: 18px;
+    height: 18px;
+    padding: 7px;
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.pixelperch-ctlcircle:hover {
+    background-color: rgba(255, 255, 255, 0.26);
+}
+
+.pixelperch-ctltitle {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.pixelperch-ctlvalue {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.pixelperch-ctlslider {
+    height: 18px;
+}
+
+.pixelperch-ctloutput {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 6px 10px;
+}
+
+.pixelperch-ctloutput:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.pixelperch-ctloutputicon {
+    margin-right: 8px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.pixelperch-ctloutputlabel {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.pixelperch-ctlfoot {
+    padding: 2px 6px 0 4px;
+}
+
+.pixelperch-ctlbattery {
+    margin-right: 6px;
+}
+
+.pixelperch-ctlbatterylabel {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.pixelperch-ctlright {
+    spacing: 4px;
+}
+
+.pixelperch-ctlgrid {
+    spacing: 4px;
+}
+
+.pixelperch-ctlrow {
+    spacing: 8px;
+}
+
+.pixelperch-ctlcell {
+    spacing: 3px;
+}
+
+.pixelperch-ctltile {
+    height: 62px;
+    border-radius: 18px;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.pixelperch-ctltile:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.pixelperch-ctltile.on {
+    background-color: #2de2ea;
+    color: #06222b;
+}
+
+.pixelperch-ctltile.on:hover {
+    background-color: #5bebf1;
+}
+
+.pixelperch-ctlmain {
+    border-radius: 18px;
+}
+
+.pixelperch-ctldivider {
+    width: 1px;
+    margin: 12px 0;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.pixelperch-ctltile.on .pixelperch-ctldivider {
+    background-color: rgba(6, 34, 43, 0.45);
+}
+
+.pixelperch-ctlchevron {
+    padding: 0 9px 0 7px;
+    border-radius: 18px;
+}
+
+.pixelperch-ctltilelabel {
+    font-size: 12px;
+    max-width: 92px;
+}
+
+.pixelperch-ctldots {
+    spacing: 8px;
+}
+
+.pixelperch-ctldot {
+    width: 6px;
+    height: 6px;
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.pixelperch-ctldot.active {
+    background-color: #fff;
+}
+
+/* ---- the notifications page ---- */
+
+.pixelperch-notifpage {
+    spacing: 6px;
+}
+
+.pixelperch-nheader {
+    spacing: 8px;
+    padding: 0 4px 2px 4px;
+}
+
+.pixelperch-ntitle {
+    font-size: 17px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.pixelperch-ncount {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.pixelperch-nclear {
+    padding: 3px 14px;
+    border-radius: 14px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.pixelperch-nclear:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.24);
+}
+
+.pixelperch-nscroll {
+    height: 190px;
+}
+
+.pixelperch-nlist {
+    spacing: 5px;
+    padding-right: 8px;
+}
+
+.pixelperch-ngroup {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+    padding: 4px 6px 0 6px;
+}
+
+.pixelperch-ncard {
+    spacing: 4px;
+    padding: 4px 6px 4px 4px;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.pixelperch-ncardtext {
+    padding: 4px 8px;
+    border-radius: 11px;
+    text-align: left;
+}
+
+.pixelperch-ncardtext:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.pixelperch-ncardtitle {
+    font-size: 14px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.pixelperch-ncardbody {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.pixelperch-nage {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+    padding: 0 4px;
+}
+
+.pixelperch-nbutton {
+    color: rgba(255, 255, 255, 0.55);
+    padding: 5px 7px;
+    border-radius: 10px;
+}
+
+.pixelperch-nbutton:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.pixelperch-nbutton.armed {
+    color: #fff;
+    background-color: rgba(220, 60, 60, 0.9);
+}
+
+/* ---- the screen time page ---- */
+
+.pixelperch-stpage {
+    spacing: 18px;
+}
+
+.pixelperch-stleft {
+    width: 250px;
+    spacing: 2px;
+}
+
+.pixelperch-stpills {
+    spacing: 4px;
+    padding-bottom: 6px;
+}
+
+.pixelperch-stpill {
+    padding: 5px 16px;
+    border-radius: 16px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.pixelperch-stpill:hover {
+    color: #fff;
+}
+
+.pixelperch-stpill.active {
+    color: #fff;
+    font-weight: bold;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.pixelperch-sttotal {
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.pixelperch-stdate {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.55);
+    padding-bottom: 6px;
+}
+
+.pixelperch-stchart {
+    height: 126px;
+    spacing: 4px;
+}
+
+.pixelperch-stcolumn {
+    padding: 0;
+}
+
+.pixelperch-stbar {
+    width: 26px;
+    border-radius: 9px;
+    background-color: rgba(255, 255, 255, 0.28);
+}
+
+.pixelperch-stbar.on {
+    background-color: #2de2ea;
+}
+
+.pixelperch-stdaylabel {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.55);
+    padding-top: 4px;
+}
+
+.pixelperch-stdaylabel.today {
+    color: #fff;
+    font-weight: bold;
+}
+
+.pixelperch-stscroll {
+    height: 232px;
+}
+
+.pixelperch-stlist {
+    spacing: 6px;
+    padding-right: 8px;
+}
+
+.pixelperch-strow {
+    spacing: 12px;
+    padding: 2px 4px;
+}
+
+.pixelperch-sticon {
+    border-radius: 8px;
+}
+
+.pixelperch-stname {
+    font-size: 15px;
+    color: #fff;
+}
+
+.pixelperch-sttrack {
+    width: 150px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.pixelperch-stfill {
+    height: 4px;
+    border-radius: 2px;
+    background-color: #2de2ea;
+}
+
+.pixelperch-sttime {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.pixelperch-stbg {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+}

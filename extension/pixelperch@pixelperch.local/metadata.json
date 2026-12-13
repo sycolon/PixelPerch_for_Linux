@@ -1,0 +1,9 @@
+{
+  "uuid": "pixelperch@pixelperch.local",
+  "name": "PixelPerch",
+  "description": "A Dynamic Island for GNOME: a small pill with the time at the top of the screen that opens on hover. Linux port of PixelPerch; needs pixelperch-daemon.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.pixelperch",
+  "version-name": "0.1.0",
+  "url": "https://github.com/Rover1218/PixelPerch"
+}

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.pixelperch" path="/org/gnome/shell/extensions/pixelperch/">
+    <key name="search-shortcut" type="as">
+      <default><![CDATA[['<Alt>space']]]></default>
+      <summary>Shortcut that opens the search</summary>
+      <description>Alt+Space normally opens a window's menu; while this is set, the window menu gives that key up. Set it to [] for no shortcut: the window menu then gets Alt+Space back.</description>
+    </key>
+    <key name="glass-blur" type="b">
+      <default>true</default>
+      <summary>Blur what is behind the open island</summary>
+      <description>The open island is a see-through panel; with this on, what is behind it is blurred too. Turn it off if it costs too much GPU or looks wrong.</description>
+    </key>
+    <key name="lyrics" type="b">
+      <default>true</default>
+      <summary>Show synced lyrics on the Music page</summary>
+      <description>The artist, title, album and length of the song playing are sent to lrclib.net to find its lyrics, once per song; the answer is kept in ~/.cache/pixelperch/lyrics. Turn it off to send nothing.</description>
+    </key>
+    <key name="screen-time" type="b">
+      <default>true</default>
+      <summary>Count the time each app is in front (the Screen time page)</summary>
+      <description>While on, the extension notes which app has the focus, and which apps play media in the background, and keeps the daily totals for 35 days in ~/.local/share/pixelperch/screentime.json (readable by you only). Nothing is sent anywhere. Turn it off to stop counting; the numbers already kept stay until you press the bin on the page.</description>
+    </key>
+    <key name="weather" type="b">
+      <default>true</default>
+      <summary>Show the weather on the Widgets page</summary>
+      <description>The name of the city is sent to open-meteo.com to find where it is, and its coordinates to get the forecast, when the Widgets page is opened (at most every 15 minutes). The answer is kept in ~/.cache/pixelperch/weather.json. Turn it off to send nothing.</description>
+    </key>
+    <key name="weather-city" type="s">
+      <default>''</default>
+      <summary>The city of the weather</summary>
+      <description>Empty means the city of the computer's time zone (Europe/Berlin gives Berlin). The pencil on the Widgets page sets it.</description>
+    </key>
+    <key name="weather-fahrenheit" type="b">
+      <default>false</default>
+      <summary>Show temperatures in Fahrenheit</summary>
+      <description>Celsius is used when this is off.</description>
+    </key>
+    <key name="wallpapers" type="b">
+      <default>true</default>
+      <summary>Online wallpapers on the Wallpapers page</summary>
+      <description>Anime, Ghibli, Nature, Space, City and Minimal come from wallhaven.cc (safe-for-work only), Today from Bing's picture of the day and Photos from picsum.photos. Only the section on show is asked for, once a day, and a picture is downloaded in full when it is picked. Turn it off to send nothing; the drawn Calm wallpapers still work.</description>
+    </key>
+    <key name="wallpaper-daily" type="b">
+      <default>false</default>
+      <summary>A new wallpaper every day</summary>
+      <description>Once a day the day's first picture of the section chosen when this was turned on becomes the wallpaper.</description>
+    </key>
+    <key name="wallpaper-daily-section" type="s">
+      <default>'calm'</default>
+      <summary>The section the daily wallpaper comes from</summary>
+      <description>One of calm, anime, ghibli, nature, space, city, minimal, today, photos.</description>
+    </key>
+    <key name="wallpaper-daily-day" type="s">
+      <default>''</default>
+      <summary>The day the wallpaper was last changed by Daily</summary>
+      <description>Written by PixelPerch; do not change.</description>
+    </key>
+    <key name="wallpaper-original" type="as">
+      <default>[]</default>
+      <summary>The wallpaper from before PixelPerch changed it</summary>
+      <description>picture-uri, picture-uri-dark and picture-options, kept so that "Yours" can bring it back. Written by PixelPerch.</description>
+    </key>
+    <key name="window-menu-backup" type="as">
+      <default>[]</default>
+      <summary>The window menu's own shortcuts, kept while the search uses one of them</summary>
+      <description>Written and cleared by PixelPerch; do not change.</description>
+    </key>
+  </schema>
+</schemalist>
