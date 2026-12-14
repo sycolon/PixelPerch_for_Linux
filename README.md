@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="PixelPerch: a Dynamic Island for GNOME" width="560">
+</p>
+
 # PixelPerch for Ubuntu
 
 A Dynamic Island for GNOME. A small pill at the top of the screen shows the time and opens on hover into a glass
