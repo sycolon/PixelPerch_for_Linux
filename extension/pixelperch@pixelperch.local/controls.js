@@ -12,6 +12,8 @@ const NM = {name: 'org.freedesktop.NetworkManager', path: '/org/freedesktop/Netw
 const NM_ACTIVE = 'org.freedesktop.NetworkManager.Connection.Active';
 const NM_DEVICE = 'org.freedesktop.NetworkManager.Device';
 const BLUEZ = {name: 'org.bluez', path: '/org/bluez/hci0', iface: 'org.bluez.Adapter1'};
+/** The lowest brightness the slider sets, in percent. */
+const BRIGHTNESS_MIN = 5;
 const GSD_POWER = {name: 'org.gnome.SettingsDaemon.Power', path: '/org/gnome/SettingsDaemon/Power', iface: 'org.gnome.SettingsDaemon.Power.Screen'};
 const GSD_RFKILL = {name: 'org.gnome.SettingsDaemon.Rfkill', path: '/org/gnome/SettingsDaemon/Rfkill', iface: 'org.gnome.SettingsDaemon.Rfkill'};
 const UPOWER = {name: 'org.freedesktop.UPower', path: '/org/freedesktop/UPower/devices/DisplayDevice', iface: 'org.freedesktop.UPower.Device'};
@@ -83,6 +85,8 @@ export class Controls {
         this._cancellable = cancellable;
         this._session = buses.session ?? Gio.DBus.session;
         this._system = buses.system ?? Gio.DBus.system;
+        this._shell = buses.shell ?? null;   // the shell's `Main`: GNOME 49 and later keep the brightness there
+        this._scaleHooked = null;            // the brightness scale whose changes we listen to
         this._subs = [];          // [bus, id]
         this._handlers = [];      // [object, id]
         this._timers = new Map();
@@ -129,9 +133,15 @@ export class Controls {
         for (const [bus, id] of this._subs)
             bus.signal_unsubscribe(id);
         this._subs = [];
-        for (const [object, id] of this._handlers)
-            object.disconnect(id);
+        for (const [object, id] of this._handlers) {
+            try {
+                object.disconnect(id);
+            } catch (e) {
+                // the object is gone already
+            }
+        }
         this._handlers = [];
+        this._scaleHooked = null;
         for (const id of this._timers.values())
             GLib.source_remove(id);
         this._timers.clear();
@@ -186,19 +196,66 @@ export class Controls {
     }
 
     // -- brightness
+    //
+    // GNOME 49 moved the screen brightness from gnome-settings-daemon into the shell: the
+    // D-Bus interface org.gnome.SettingsDaemon.Power.Screen is gone, and the value is
+    // Main.brightnessManager.globalScale (0 to 1). That scale is missing when no screen
+    // can be dimmed from software (a desktop with an ordinary monitor). Older versions
+    // still answer on D-Bus, so that stays as the way for them.
+
+    /** The shell's brightness scale, or null. */
+    _scale() {
+        try {
+            return this._shell?.brightnessManager?.globalScale ?? null;
+        } catch (e) {
+            return null;
+        }
+    }
 
     _readBrightness() {
+        const scale = this._scale();
+        if (scale) {
+            if (this._scaleHooked !== scale) {
+                try {
+                    this._handlers.push([scale, scale.connect('notify::value', () => this._readBrightness())]);
+                    this._scaleHooked = scale;
+                } catch (e) {
+                    log(`PixelPerch: cannot listen to the brightness: ${e.message}`);
+                }
+            }
+            const value = Number(scale.value);
+            this.brightness = Number.isFinite(value)
+                ? {ok: true, percent: Math.round(Math.min(1, Math.max(0, value)) * 100)}
+                : {ok: false, percent: 0};
+            this._changed();
+            return;
+        }
         getProp(this._session, GSD_POWER, GSD_POWER.iface, 'Brightness', this._cancellable, value => {
             this.brightness = {ok: typeof value === 'number' && value >= 0, percent: typeof value === 'number' ? Math.max(0, value) : 0};
             this._changed();
         });
     }
 
+    /** Looks again: the shell's scale can appear later than the page (a monitor plugged in). */
+    refresh() {
+        this._readBrightness();
+    }
+
     setBrightness(percent) {
         if (!this.brightness.ok)
             return;
-        const value = Math.min(100, Math.max(0, Math.round(percent)));
+        // never to zero: a black screen can't be brought back with this slider
+        const value = Math.min(100, Math.max(BRIGHTNESS_MIN, Math.round(percent)));
         this.brightness.percent = value;
+        const scale = this._scale();
+        if (scale) {
+            try {
+                scale.value = value / 100;
+            } catch (e) {
+                log(`PixelPerch: cannot set the brightness: ${e.message}`);
+            }
+            return;
+        }
         setProp(this._session, GSD_POWER, GSD_POWER.iface, 'Brightness', new GLib.Variant('i', value), this._cancellable);
     }
 

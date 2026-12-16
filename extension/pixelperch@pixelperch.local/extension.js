@@ -2679,6 +2679,7 @@ class Island {
         this._cVolume.card.add_child(this._cOutput);
 
         this._cBright = slider('display-brightness-symbolic', this._('Brightness'), null, 'bright', (f, done) => {
+            f = Math.max(0.05, f);   // as the controller: never to a black screen
             this._ctlBright = f;
             this._ctl?.setBrightness(f * 100);
             this._cBright.area.queue_repaint();
@@ -2781,10 +2782,11 @@ class Island {
 
     _enterControls() {
         if (!this._ctl)
-            this._ctl = new Controls(() => this._renderControls(), this._cancellable);
+            this._ctl = new Controls(() => this._renderControls(), this._cancellable, {shell: Main});
         if (!this._ctlModel)
             this._makeControlTiles();
         this._ctl.start();
+        this._ctl.refresh();
         this._renderControls();
     }
 
